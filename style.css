@@ -1,0 +1,112 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+form input, form textarea, form select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+form button {
+  background: #3498db;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+form button:hover {
+  background: #2980b9;
+}
+
+#search {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 20px;
+}
+
+.task {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.task h3 {
+  margin: 0 0 5px;
+  color: #2c3e50;
+}
+
+.task p {
+  margin: 3px 0;
+}
+
+.concluida {
+  border-left: 5px solid #27ae60;
+  background: #eafaf1;
+}
+
+.task button {
+  margin-right: 8px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.3s;
+}
+
+.task button:nth-child(1) {
+  background: #27ae60;
+  color: #fff;
+}
+
+.task button:nth-child(1):hover {
+  background: #1e8449;
+}
+
+.task button:nth-child(2) {
+  background: #f39c12;
+  color: #fff;
+}
+
+.task button:nth-child(2):hover {
+  background: #d68910;
+}
+
+.task button:nth-child(3) {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.task button:nth-child(3):hover {
+  background: #c0392b;
+}
